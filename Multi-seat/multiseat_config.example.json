@@ -1,0 +1,15 @@
+{
+  "soundvolumeview_path": "C:\\Tools\\SoundVolumeView\\SoundVolumeView.exe",
+  "aster_path": "C:\\Program Files\\ASTER\\Aster.exe",
+  "auto_launch_aster": false,
+  "station_users": {
+    "station1": "PCNAME\\user1",
+    "station2": "PCNAME\\user2"
+  },
+  "input_assignments": {},
+  "monitor_roles": {},
+  "custom_apps": [
+    {"name": "Notepad", "command": "notepad.exe"},
+    {"name": "Browser", "command": "start https://www.google.com"}
+  ]
+}
